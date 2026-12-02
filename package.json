@@ -1,0 +1,13 @@
+{
+  "name": "laravel-rust-docs-cn",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs_cn",
+    "docs:build": "vitepress build docs_cn",
+    "docs:preview": "vitepress preview docs_cn"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  }
+}

@@ -2,3 +2,6 @@
 # Written by tests that forget to keep sessions in memory.
 /storage
 /.cargo/config.local.toml
+/node_modules
+/docs_cn/.vitepress/dist
+/docs_cn/.vitepress/cache

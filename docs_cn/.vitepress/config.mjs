@@ -44,6 +44,16 @@ export default defineConfig({
   base: '/rust-framework/',
   ignoreDeadLinks: true,
 
+  markdown: {
+    config: (md) => {
+      const defaultCodeInline = md.renderer.rules.code_inline
+      md.renderer.rules.code_inline = (tokens, idx, options, env, self) => {
+        const html = defaultCodeInline(tokens, idx, options, env, self)
+        return html.replace(/^<code(\s|>)/, '<code v-pre$1')
+      }
+    },
+  },
+
   themeConfig: {
     nav: [
       { text: '文档', link: '/installation' },
